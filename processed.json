@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_check": "2026-12-11T23:00:06+08:00",
+  "last_check": "2026-12-23T21:44:03+08:00",
   "processed": {
     "1454": {
       "url": "https://ak.hypergryph.com/news/1454",
@@ -48,6 +48,18 @@
       "notify_channel": null,
       "reason": "命中普通公告排除词：时装",
       "summary": "活动[活动预告]「逐影集趣」限时活动即将开启2026 // 09 / 15一、「逐影集趣」限时活动开启关卡开放时间：09月20日 16:00 - 09月30日 03:59解锁条件：通关主线 1-10活动说明：活动期间将开放「逐影集趣」限时活动，玩家可通过活动关卡作战获取【绒绒欢乐像】，提升【逐影之礼】等级获取相应...",
+      "notify_error": null
+    },
+    "3025": {
+      "url": "https://ak.hypergryph.com/news/3025",
+      "title": "《星愿入笺》网页活动开启",
+      "first_seen_at": "2026-12-23T21:44:02+08:00",
+      "last_seen_at": "2026-12-23T21:44:02+08:00",
+      "is_maintenance": false,
+      "notified": false,
+      "notify_channel": null,
+      "reason": "AI classification failed: 410 status code (no body)",
+      "summary": "《星愿入笺》网页活动开启",
       "notify_error": null
     },
     "3033": {
@@ -312,6 +324,18 @@
       "notify_channel": null,
       "reason": "命中普通公告排除词：时装",
       "summary": "活动[活动预告]2026感谢庆典即将开启2026 // 10 / 242026「感谢庆典」限时活动 Part.1一、2026「感谢庆典」，SideStory「时间啊，向前！」活动限时开启活动说明：活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖...",
+      "notify_error": null
+    },
+    "0782": {
+      "url": "https://ak.hypergryph.com/news/0782",
+      "title": "[活动预告]「玲珑心愿」纪念活动即将开启",
+      "first_seen_at": "2026-12-23T21:44:02+08:00",
+      "last_seen_at": "2026-12-23T21:44:02+08:00",
+      "is_maintenance": false,
+      "notified": false,
+      "notify_channel": null,
+      "reason": "命中普通公告排除词：时装",
+      "summary": "活动[活动预告]「玲珑心愿」纪念活动即将开启2026 // 12 / 23一、「玲珑心愿」纪念活动开启活动时间：12月23日 20:30 - 2027年01月02日 03:59活动说明：活动期间内，全平台PV播放量达到特定值可解锁特辑/吉时溶月、可交互家具、兔兔礼品盒（使用后随机获得指定养成素材）、作战记录等奖励...",
       "notify_error": null
     }
   }
